@@ -1,0 +1,1 @@
+python3 its_summary_multi.py --excel ch_analysis.xlsx --algo_start 2025-06-30 --algo_end 2025-07-17 --updates_json '{"T1 BetMGM":"2025-07-22","T1 Duelz":"2025-07-14","T1 VoodooDreams":"2025-07-14","T1 MrQ":"2025-07-14","T1 Pink Casino":"2025-07-14","T1 Lottoland":"2025-07-14","T1 Dove Slots":"2025-07-14"}' --output results_all_vars.xlsx
